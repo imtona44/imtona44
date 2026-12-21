@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abdulrahman Tounsi</h1>
 
-<h3 align="center">Full-Stack Developer moving into Cybersecurity</h3>
+<h3 align="center">Full-Stack Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=imtona44&label=Profile%20views&color=0e75b6&style=flat" alt="imtona44" />
@@ -10,21 +10,20 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Computer Engineering graduate** with hands-on programming experience across **embedded systems, web development, and database-driven applications**, now moving into **cybersecurity**.
+I'm a Computer Engineering graduate who likes building things. Most of what's here started because an idea seemed interesting, or because I was having fun making it.
 
-I've built functional systems end to end — from RFID attendance trackers and face-recognition platforms to full-stack web tools. I like taking something from hardware setup or a blank repo all the way through to software people actually use. Lately that means security tools: a browser extension that blocks phishing sites, and a game that teaches bug bounty hunting.
+So far that's been RFID attendance trackers, face-recognition systems, full-stack web apps, a browser extension and an 8-bit game. My favourite part is taking something from a blank repo, or a box of parts, to something people can actually use.
 
-* 🎓 BS Computer Engineering
-* 🛡️ Security: phishing detection, browser extension security, web vulnerabilities
-* 💻 Full-stack web development — React/Next.js front ends on Node.js & NestJS APIs
-* 🔌 Embedded systems & IoT — ESP32, Raspberry Pi 5, RFID, sensor integration
-* 👁️ Computer vision — facial recognition pipelines with OpenCV, UniFace and ONNX Runtime
-* 🗄️ Databases — PostgreSQL, MySQL, Supabase
-* 🌱 Currently learning web security
+What I usually work with:
+
+* 💻 **Web:** React and Next.js on the front, Node.js and NestJS on the back
+* 🔌 **Hardware:** ESP32, Raspberry Pi 5, RFID and sensors
+* 👁️ **Computer vision:** face recognition with OpenCV, UniFace and ONNX Runtime
+* 🗄️ **Databases:** PostgreSQL, MySQL and Supabase
 
 ---
 
-### 🛡️ Security Projects
+### 🎮 Personal Projects
 
 #### 🐟 [Phish Detector](https://github.com/imtona44/phish-detector): Browser Extension That Blocks Phishing Sites
 
