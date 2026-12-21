@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abdulrahman Tounsi</h1>
 
-<h3 align="center">Full-Stack Developer |  Tech Enthusiast | Software Developer</h3>
+<h3 align="center">Full-Stack Developer moving into Cybersecurity</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=imtona44&label=Profile%20views&color=0e75b6&style=flat" alt="imtona44" />
@@ -10,16 +10,40 @@
 
 ### 👨‍💻 About Me
 
-I'm a **Computer Engineering graduate** with hands-on programming experience across **embedded systems, web development, and database-driven applications**.
+I'm a **Computer Engineering graduate** with hands-on programming experience across **embedded systems, web development, and database-driven applications**, now moving into **cybersecurity**.
 
-I've built functional systems end to end — from RFID attendance trackers and face-recognition platforms to full-stack web tools. I like taking something from hardware setup or a blank repo all the way through to software people actually use.
+I've built functional systems end to end — from RFID attendance trackers and face-recognition platforms to full-stack web tools. I like taking something from hardware setup or a blank repo all the way through to software people actually use. Lately that means security tools: a browser extension that blocks phishing sites, and a game that teaches bug bounty hunting.
 
 * 🎓 BS Computer Engineering
+* 🛡️ Security: phishing detection, browser extension security, web vulnerabilities
 * 💻 Full-stack web development — React/Next.js front ends on Node.js & NestJS APIs
 * 🔌 Embedded systems & IoT — ESP32, Raspberry Pi 5, RFID, sensor integration
 * 👁️ Computer vision — facial recognition pipelines with OpenCV, UniFace and ONNX Runtime
 * 🗄️ Databases — PostgreSQL, MySQL, Supabase
-* 🌱 Quick learner, strong problem-solver, growing into a professional development role
+* 🌱 Currently learning web security
+
+---
+
+### 🛡️ Security Projects
+
+#### 🐟 [Phish Detector](https://github.com/imtona44/phish-detector): Browser Extension That Blocks Phishing Sites
+
+*Dec 2026 · Open Source · JavaScript · Manifest V3 · Node.js · Playwright · GitHub Actions*
+
+* Blocks reported phishing sites and fake brand addresses (`paypa1.com`, `roblox.com.et`) with a full-page warning that says why in plain words
+* Checks every page on the user's own device; the pages you visit are never sent anywhere
+* Runs an automated pipeline that rebuilds a list of about 800,000 phishing entries every 3 hours from three open sources, with safety checks that stop it from blocking popular sites
+* Blocked 200 of 200 randomly picked listed addresses with no false alarms on 59 real sites; its limits, such as brand-new phishing sites, are documented openly in the README
+
+---
+
+#### 👾 [Bug Quest](https://github.com/imtona44/Bug-Quest): Learn Bug Bounty Hunting as an 8-Bit Adventure
+
+*Open Source · Astro · React · TypeScript* · **[▶ Play it live](https://imtona44.github.io/Bug-Quest/)**
+
+* Free browser game that explains how real websites get hacked, based on *Real-World Bug Hunting* by Peter Yaworski
+* 6 worlds, 19 levels and 190 scenario questions, each level a short lesson followed by a boss fight
+* Playable by keyboard and screen reader, on desktop and phone, with no account needed
 
 ---
 
@@ -95,7 +119,7 @@ I've built functional systems end to end — from RFID attendance trackers and f
 </p>
 
 <p align="left">
-  <sub>Also: React Native · PyQt5 · ONNX Runtime · UniFace · picamera2 · gpiozero · ESP32 · VS Code</sub>
+  <sub>Also: Astro · Playwright · GitHub Actions · React Native · PyQt5 · ONNX Runtime · UniFace · picamera2 · gpiozero · ESP32 · VS Code</sub>
 </p>
 
 ---
@@ -151,7 +175,6 @@ I've built functional systems end to end — from RFID attendance trackers and f
 ---
 
 ### 📊 GitHub Stats
-
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=imtona44&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
