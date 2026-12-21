@@ -3,6 +3,10 @@
 <h3 align="center">Full-Stack Developer</h3>
 
 <p align="center">
+  <a href="https://abdulrahman-tounsi.vercel.app"><b>🌐 See my portfolio</b></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=imtona44&label=Profile%20views&color=0e75b6&style=flat" alt="imtona44" />
 </p>
 
@@ -184,6 +188,9 @@ What I usually work with:
 ### 📫 Connect With Me
 
 <p align="center">
+  <a href="https://abdulrahman-tounsi.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="mailto:imtona44@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
