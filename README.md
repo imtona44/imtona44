@@ -169,7 +169,7 @@ What I usually work with:
 
 ### 📌 Academic Projects
 
-#### 📡 ATTENDIFY — RFID-Based Attendance Monitoring System
+#### 📡 ATTENDIFY (v1) — RFID-Based Attendance Monitoring System
 
 *Feb – Mar 2025 · Embedded Systems Capstone · Team of 4 · ESP32 · Arduino IDE · C*
 
@@ -178,9 +178,11 @@ What I usually work with:
 
 ---
 
-#### 🧠 [ADV-Attendify](https://github.com/imtona44/adv-attendify) — Face Recognition Advising & Attendance System
+#### 🧠 [ADV-Attendify](https://github.com/imtona44/adv-attendify) (v2) — Face Recognition Advising & Attendance System
 
 *Dec 2025 – Apr 2026 · Team of 4 · Raspberry Pi 5 · Python · HTML/CSS · Supabase*
+
+* Version 2 of ATTENDIFY: replaced the RFID cards with face recognition, adding anti-spoofing and a web portal
 
 * Built a facial-recognition pipeline in Python running on Raspberry Pi 5 to automate attendance capture and advising check-ins
 * Designed the web front end and connected it to a Supabase cloud database for persistent, multi-user record storage
