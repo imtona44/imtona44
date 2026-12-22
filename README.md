@@ -16,7 +16,7 @@
 
 I'm a Computer Engineering graduate who likes building things. Most of what's here started because an idea seemed interesting, or because I was having fun making it.
 
-So far that's been RFID attendance trackers, face-recognition systems, full-stack web apps, a browser extension and an 8-bit game. My favourite part is taking something from a blank repo, or a box of parts, to something people can actually use.
+So far that's been RFID attendance trackers, face-recognition systems, full-stack web apps, a browser extension, an 8-bit game and a pixel detective that checks your files. My favourite part is taking something from a blank repo, or a box of parts, to something people can actually use.
 
 What I usually work with:
 
@@ -28,6 +28,17 @@ What I usually work with:
 ---
 
 ### 🎮 Personal Projects
+
+#### 🕵️ [Safe to share?](https://github.com/imtona44/safe-to-share): Checks Your Files for Private Info Before You Send Them
+
+*Dec 2026 · Open Source · TypeScript · Vite · PDF.js · Tesseract · GitHub Actions* · **[⬇ Download it](https://github.com/imtona44/safe-to-share/releases/latest)**
+
+* Finds things you didn't mean to share: passwords and keys, names hidden under black boxes in PDFs, deleted text in Word files, hidden Excel sheets and where a photo was taken
+* Reads the words in screenshots and scanned pages too, and can check a whole folder at once
+* It's a single HTML file that opens with a double-click and works offline, so nothing leaves your computer
+* Looks like a detective's corkboard from a retro game; what it can't catch is listed openly in the README
+
+---
 
 #### 🐟 [Phish Detector](https://github.com/imtona44/phish-detector): Browser Extension That Blocks Phishing Sites
 
