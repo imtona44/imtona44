@@ -16,7 +16,7 @@
 
 I'm a Computer Engineering graduate who likes building things. Most of what's here started because an idea seemed interesting, or because I was having fun making it.
 
-So far that's been RFID attendance trackers, face-recognition systems, full-stack web apps, a browser extension, an 8-bit game and a pixel detective that checks your files. My favourite part is taking something from a blank repo, or a box of parts, to something people can actually use.
+So far that's been RFID attendance trackers, face-recognition systems, full-stack web apps, two browser extensions, an 8-bit game and a pixel detective that checks your files. My favourite part is taking something from a blank repo, or a box of parts, to something people can actually use.
 
 What I usually work with:
 
@@ -28,6 +28,17 @@ What I usually work with:
 ---
 
 ### 🎮 Personal Projects
+
+#### 🤨 [Doubtfile](https://github.com/imtona44/doubtfile): Browser Extension That Checks Your Downloads for Hidden Programs
+
+*Dec 2026 · Open Source · JavaScript · Manifest V3 · Node.js · Playwright · GitHub Actions* · **[⬇ Download it](https://github.com/imtona44/doubtfile/releases/latest)**
+
+* Checks every file as soon as it's downloaded, and warns you in plain words if it's pretending to be something else (`invoice.pdf.exe`) or hiding a program inside
+* Looks inside JPGs and PDFs, including files attached to a PDF, and stays quiet when nothing is wrong
+* Everything runs on the user's own computer; files are never sent anywhere
+* No false alarms on 1,374 test JPGs and PDFs; what it can't catch is listed openly in the README
+
+---
 
 #### 🕵️ [Safe to share?](https://github.com/imtona44/safe-to-share): Checks Your Files for Private Info Before You Send Them
 
